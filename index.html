@@ -2,7 +2,7 @@
 <html>
     <head>
         <link rel="stylesheet" href="styles.css">
-        <title>Fight of the Elements - Vinni</title>
+        <title>Fight of the Elements</title>
     </head>
     
     <body>
@@ -27,30 +27,33 @@
             <section class="choices">
                 <div class="player-element-container">
                     <h2>CHOOSE YOUR ELEMENT:</h2>
-                    <img src="images/fire.png" alt="">
-                    <img src="images/water.png" alt="">
-                    <img src="images/grass.png" alt="">
+                    <img class="player-choice" id="player-fire-image" src="images/fire.png" alt="Image of the fire element for player">
+                    <img class="player-choice" id="player-water-image" src="images/water.png" alt="Image of the water element for player">
+                    <img class="player-choice" id="player-grass-image" src="images/grass.png" alt="Image of the grass element for player">
                 </div>
                 <div class="cpu-element-container">
                     <h2>CPU CHOOSES:</h2>
-                    <img src="images/grass.png" alt="">
+                    <img id="cpu-choice" src="images/grass.png" alt="Image of the CPU chosen element">
                 </div>
             </section>
 
             <section class="battle">
                 <div class="vs-header">
-                    <h1>THE FIGHT IS</h1>
+                    <h1 id="battle-text">THE FIGHT IS</h1>
                 </div>
                 <div class="vs-container">
-                    <img src="images/fire.png" alt="">
-                    <h2>VS</h2>
-                    <img src="images/grass.png" alt="">
+                    <img id="player-vs-image" src="images/fire.png" alt="Image of player chosen elment">
+                    <h2 id="vs-text">VS</h2>
+                    <img id="cpu-vs-image" src="images/grass.png" alt="Image of CPU chosen elment">
                 </div>
             </section>
 
             <section class="result">
-                <h1>CONGRATULATIONS, YOU WON!</h1>
+                <h1 id="result-message">TO PLAY, CHOOSE YOUR ELEMENT!</h1>
             </section>
         </main>
+
+        <script src="script.js" defer></script>
+
     </body>
 </html>
